@@ -1,0 +1,65 @@
+═══════════════════════════════════════════════════════════════
+  QUICK START - GET YOUR APPLICATION RUNNING
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Install Node.js (if not already installed)
+  → Download from: https://nodejs.org/
+  → Choose the LTS version
+
+STEP 2: Install Dependencies
+  → Open terminal/command prompt in this folder
+  → Run: npm install
+     OR: pnpm install (if you have pnpm)
+
+STEP 3: Start the Application
+  → Run: npm run dev
+     OR: pnpm dev
+     OR: Double-click run.bat (Windows)
+     OR: Run: .\run.ps1 (PowerShell)
+
+STEP 4: Open Your Browser
+  → Go to: http://localhost:3000
+  → Admin Login:
+     Email: admin@blog.com
+     Password: admin123
+
+═══════════════════════════════════════════════════════════════
+  OPTIONAL: Database Setup
+═══════════════════════════════════════════════════════════════
+
+The app works WITHOUT a database, but for full features:
+
+1. Create .env.local file in this folder
+2. Add your database connection:
+   
+   For Neon (PostgreSQL):
+   DATABASE_URL=postgresql://user:pass@host/db?sslmode=require
+   
+   For MySQL:
+   DATABASE_URL=mysql://user:pass@host:3306/db
+
+3. Visit admin dashboard and click "Initialize DB"
+
+See DATABASE_SETUP.md for detailed instructions.
+
+═══════════════════════════════════════════════════════════════
+  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+❌ "npm is not recognized"
+   → Install Node.js from nodejs.org
+
+❌ Port 3000 already in use
+   → Next.js will use 3001, 3002, etc. automatically
+
+❌ Database connection errors
+   → App works without database
+   → Set DATABASE_URL in .env.local to enable database features
+
+❌ Module not found errors
+   → Run: npm install (or pnpm install) again
+
+═══════════════════════════════════════════════════════════════
+
+For more help, see START_HERE.md
+
